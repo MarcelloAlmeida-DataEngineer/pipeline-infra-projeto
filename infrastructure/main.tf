@@ -1,6 +1,6 @@
 
 # Criacao do Catalog
-resource "databricks_catalog" "sandbox" {
+data "databricks_catalog" "sandbox" {
   name    = "dev_sandbox"
   comment = "Catalogo criado via Terraform"
 }
