@@ -1,8 +1,7 @@
 
 # Criacao do Catalog
 data "databricks_catalog" "sandbox" {
-  name    = "dev_sandbox"
-  comment = "Catalogo criado via Terraform"
+  name = "sandbox"
 }
 
 # Criacao do Schema
