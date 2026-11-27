@@ -7,7 +7,7 @@ resource "databricks_catalog" "sandbox" {
 
 # Criacao do Schema
 resource "databricks_schema" "bronze" {
-  catalog_name = databricks_catalog.financeiro.name
+  catalog_name = databricks_catalog.sandbox.name
   name         = "bronze"
   comment      = "Camada Bronze"
 }
